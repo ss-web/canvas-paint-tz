@@ -1,0 +1,15 @@
+node_modules
+dist
+build
+coverage
+*.log
+.DS_Store
+.env
+.idea
+.vscode
+.next
+*.iml
+*.suo
+bun.lockb
+yarn.lock
+package-lock.json
